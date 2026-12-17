@@ -1,0 +1,11 @@
+/* Aquilha, S.A. brand. Aquilha uses the Telos colours and fonts (telos/tokens.css, fonts/fonts.css).
+   Its mark is a wordmark in type, not a logo file: "Aquilha" in Cormorant Garamond 500, capitals, wide spacing. */
+.aquilha-wordmark {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 26px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+.aquilha-wordmark.on-dark { color: var(--warm-white); }

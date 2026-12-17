@@ -1,0 +1,29 @@
+/* Telos Academy brand tokens. The live site (css/style.css) and every deck use these values. */
+:root {
+  /* Greens */
+  --forest:      #2C3B27;  /* deep forest: dark backgrounds, headings */
+  --forest-mid:  #3D5A34;  /* hover state */
+  --moss:        #4A7A45;  /* action colour: buttons, accents */
+  --sage:        #8FAE82;  /* labels on dark */
+  --sage-light:  #B8CDB0;  /* text on dark */
+
+  /* Oranges */
+  --terracotta:  #B85C38;  /* roof tiles: bold accent */
+  --clay:        #C4783A;  /* warm accent */
+  --dune:        #D4A96A;  /* sandy amber: soft highlight */
+
+  /* Earths */
+  --earth:       #3A2E22;  /* deep earth */
+  --stone:       #7A6B5A;  /* mid text */
+  --sand:        #A89880;  /* light text, captions */
+
+  /* Neutrals */
+  --warm-white:  #F5F0E8;  /* page background */
+  --cream:       #EDE5D8;  /* section background */
+  --parchment:   #E2D8C8;  /* card background */
+  --linen:       #D4C8B4;  /* borders, dividers */
+
+  /* Type */
+  --font-serif:  'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans:   'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}

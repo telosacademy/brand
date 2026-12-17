@@ -1,0 +1,8 @@
+{
+  "name": "@telos/brand",
+  "version": "1.0.0",
+  "description": "Telos Academy and Aquilha brand: logos, fonts, colours. No photos.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "files": ["telos", "aquilha", "fonts", "LICENSE.md"],
+  "exports": { "./*": "./*" }
+}
