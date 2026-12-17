@@ -14,8 +14,10 @@ Photos live in the private `decks` repo and in the website repo.
 
 ## Use it in another repo
 
+Pin one brand commit in `package.json`, as a tarball (no git or token needed, so Cloudflare builds can fetch it):
+
 ```
-npm install github:telosacademy/brand#v1.0.0
+"@telos/brand": "https://github.com/telosacademy/brand/archive/<commit>.tar.gz"
 ```
 
 Then copy the files you need out of `node_modules/@telos/brand/` in a `postinstall` script. A site cannot serve
@@ -23,8 +25,7 @@ files from `node_modules`. The `decks` repo does this with `tools/brand.mjs`.
 
 ## Change the brand
 
-1. Change the files here in a PR, and merge it.
-2. Raise `version` in `package.json` and tag it: `git tag v1.1.0 && git push --tags`.
-3. In each repo that uses it, change the tag in its `package.json` and run `npm install`.
+1. Change the files here in a PR, and merge it. Raise `version` in `package.json`.
+2. In each repo that uses it, put the new commit in the URL and run `npm install`.
 
 Each repo moves to the new version when it is ready, so a logo change never breaks a deck by surprise.
